@@ -1,0 +1,17 @@
+[project]
+name = "regret"
+version = "0.1.0"
+description = "What if I had chosen differently? An agent plus a Monte Carlo simulator."
+requires-python = ">=3.11"
+dependencies = [
+    "anthropic>=2.25",
+    "claude-agent-sdk>=0.2.205",
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+]
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

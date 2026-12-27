@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+.pytest_cache/
+runs/
+.env
+
+# local only: other demos and experiments
+examples/*
+!examples/petersburg.py
+experiments/
+tests/test_demos.py
